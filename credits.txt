@@ -1,0 +1,241 @@
+【素材与制作说明】
+角色模型｜Victoria Rubin，pixiv Inc.（CC0 1.0），项目中调整了材质与动作。
+https://vroid.pixiv.help/hc/ja/articles/360014900233
+
+星表｜David Nash（Astronexus）的 HYG v4.1。经筛选、精简字段及调整数值精度，改编星表沿用 CC BY-SA 4.0。
+https://github.com/astronexus/HYG-Database/tree/main/hyg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+溪水录音｜TwoWings《Brook sound.ogg》（CC BY 3.0），经截取、滤波、调音和交叉淡化处理。
+https://commons.wikimedia.org/wiki/File:Brook_sound.ogg
+https://creativecommons.org/licenses/by/3.0/
+
+其他音效｜Pixabay（Pixabay Content License），经剪辑与混音。溪水由 Alex_Jauk 录制，夜间环境声来自 cclaretc 和 Eryliaa，篝火声来自 SoundReality，衣料摩擦声来自 u_9h36r6afbs。
+https://pixabay.com/service/license-summary/
+
+配乐、雨声和膝枕 ASMR 由项目程序合成。片头头显参照 PICO Space Pro 公开产品资料建模。
+
+【Pixabay 分项来源】
+
+Creek Flowing Ambience — Alex_Jauk
+https://pixabay.com/sound-effects/nature-creek-flowing-ambience-216683/
+
+Night Ambience — cclaretc
+https://pixabay.com/sound-effects/nature-night-ambience-17064/
+
+Night Forest with Frogs and Crickets for Sleep — Eryliaa
+https://pixabay.com/de/sound-effects/natur-night-forest-with-frogs-and-crickets-for-sleep-451153/
+
+Fire In The Night Forest — SoundReality
+https://pixabay.com/sound-effects/nature-fire-in-the-night-forest-226199/
+
+Cloth rub(props sound) — u_9h36r6afbs
+https://pixabay.com/sound-effects/film-special-effects-cloth-rubprops-sound-315887/
+
+【其他资料】
+应用部分动作参考 CMU Graphics Lab Motion Capture Database（NSF EIA-0196217），BVH 转换由 Bruce Hahne 完成。
+https://mocap.cs.cmu.edu/
+https://github.com/una-dinosauria/cmu-mocap
+头显外观参考 https://www.picoxr.com/cn/products/pico-space-pro/
+视频排版使用微软雅黑、宋体、Georgia。
+
+
+【应用 · 角色和动作】
+Victoria Rubin (β Ver AvatarSample_4) by pixiv Inc. — CC0 1.0 Universal
+Original model notice: https://vroid.pixiv.help/hc/ja/articles/360014900233
+Publisher listing: https://hub.vroid.com/en/characters/2792872861023597723/models/5013769147837660446
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Source file Victoria_Rubin.vrm was obtained from this public redistribution:
+https://github.com/madjin/vrm-samples/blob/e16eb187100149a315ad92c3c9968f1d5baa6c7d/vroid/beta/Victoria_Rubin.vrm
+Source SHA-256: b1372131bdbf233f46320146d565f342a7e4f6f4b8f2aefb301f1a283ec07e1e
+
+Pillow Stars modified the model by creating a seated pose, baking the supplied blink shape into a resting pose,
+and converting the materials for UE mobile rendering. The APK includes the resulting Unreal assets.
+
+Companion walk comes from take 37_01 (slow walk) in the CMU Graphics Lab Motion Capture Database.
+This research was funded by NSF grant EIA-0196217.
+Database and usage notice: https://mocap.cs.cmu.edu/
+MotionBuilder BVH conversion by Bruce Hahne, 2010 release: https://github.com/una-dinosauria/cmu-mocap
+BVH SHA-256: 9103f9659627e54efd5cdc032185de5262571e9382ad5103da53d2d110ffe604
+Pillow Stars retargeted samples 159–314 to Victoria, closed the loop and adjusted for the model's skirt and shoes.
+
+The data used in this project was obtained from mocap.cs.cmu.edu.
+The database was created with funding from NSF EIA-0196217.
+Additional CMU Graphics Lab takes, 120 Hz, zero-based inclusive frame indices:
+16_33 (134–244) slow walk to stop, speed by remaining distance
+86_09 (1370–1578, 2100–2780) seated glance and weight shift, head and ribcage orientation
+143_18 (52–212) sit down, pelvis travel and descent, torso and head inclination, bilateral reach
+111_12 (660–1128) lie down, reclining progress and upper body support
+111_21 (957–1220) roll, shoulder and pelvis timing
+Source BVH conversion by Bruce Hahne (2010):
+https://github.com/una-dinosauria/cmu-mocap/tree/09a07f54f3bbb58797325f009282d0b2048a2871/data
+Scripts/BuildCompanionLibrary.py verifies each BVH hash and derives 33 samples per channel.
+The runtime blends these curves with the character's contact poses. Raw captures are excluded.
+
+
+【应用 · 音效】
+Pillow Stars / 枕边星窗
+
+Sound effects adapted for Pillow Stars from the following Pixabay recordings.
+Prepared as short loops and positional game cues using excerpting, filtering,
+level adjustment, layering, resampling and crossfades. License summary:
+https://pixabay.com/service/license-summary/
+
+窗边细雨 / Window rain
+rain_on_window — pillonoise
+https://pixabay.com/sound-effects/household-rain-on-window-77620/
+Rain Sounds Ambience — DRAGON-STUDIO
+https://pixabay.com/sound-effects/nature-rain-sounds-ambience-351115/
+
+海浪 / Ocean
+Baltic Sea Beach Waves Distant — SoundReality
+https://pixabay.com/sound-effects/nature-baltic-sea-beach-waves-distant-611955/
+Sea gently lapping waves far away seagulls — JonathanSlatterMusic
+https://pixabay.com/sound-effects/nature-sea-gently-lapping-waves-far-away-seagulls-486892/
+
+溪水 / Brook
+Creek Flowing Ambience — Alex_Jauk
+https://pixabay.com/sound-effects/nature-creek-flowing-ambience-216683/
+
+夜虫 / Night insects
+Night Ambience — cclaretc
+https://pixabay.com/sound-effects/nature-night-ambience-17064/
+Night Forest with Frogs and Crickets for Sleep — Eryliaa
+https://pixabay.com/de/sound-effects/natur-night-forest-with-frogs-and-crickets-for-sleep-451153/
+
+林风 / Forest wind
+Windy Forest And Birds Ambience — Alex_Jauk
+https://pixabay.com/sound-effects/nature-windy-forest-and-birds-ambience-211720/
+Sound of Rustling leaves in a light breeze HD — MIGHTUSER
+https://pixabay.com/sound-effects/nature-sound-of-rustling-leaves-in-a-light-breeze-hd-260729/
+
+篝火 / Campfire
+Fire In The Night Forest — SoundReality
+https://pixabay.com/sound-effects/nature-fire-in-the-night-forest-226199/
+
+木门门闩 / Door latch
+Old wooden door with a latch, Opening and closing — STRACHszydło
+https://pixabay.com/sound-effects/film-special-effects-old-wooden-door-with-a-latch-opening-and-closing-544539/
+
+木地板脚步 / Wood footsteps
+Footsteps on wood floor — IENBA
+https://pixabay.com/sound-effects/household-footsteps-on-wood-floor-14735/
+
+梳刷 / Head stroke
+Brushing sweeping hair slow abstract 06 — TRP
+https://pixabay.com/sound-effects/film-special-effects-brushing-sweeping-hair-slow-abstract-06-94366/
+
+布料轻擦 / Cloth touch
+Cloth rub(props sound) — u_9h36r6afbs
+https://pixabay.com/sound-effects/film-special-effects-cloth-rubprops-sound-315887/
+
+翻页 / Page turn
+Page Turns, Book Close — FunWithSound
+https://pixabay.com/sound-effects/household-page-turns-book-close-31535/
+
+
+【应用 · 星表】
+BrightStars.csv is adapted from the HYG Database v4.1 by David Nash (Astronexus).
+Source: https://github.com/astronexus/HYG-Database/tree/main/hyg
+Licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: retained HIP, J2000 right ascension and declination, and visual magnitude.
+Filtered by magnitude and galactic latitude, retained selected Pleiades members,
+and rounded the values. The adapted catalog is provided under CC BY-SA 4.0.
+
+
+【应用 · 字体】
+This Font Software is licensed under the SIL Open Font License,
+Version 1.1.
+
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to
+provide a free and open framework in which fonts may be shared and
+improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software
+components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to,
+deleting, or substituting -- in part or in whole -- any of the
+components of the Original Version, by changing formats or by porting
+the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed,
+modify, redistribute, and sell modified and unmodified copies of the
+Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in
+Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the
+corresponding Copyright Holder. This restriction only applies to the
+primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created using
+the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
