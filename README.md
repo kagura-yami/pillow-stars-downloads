@@ -2,7 +2,7 @@
 
 **v0.1.90 · ARM64 · 86.8 MiB**　点击上方标题直接下载安装包，无需登录。
 
-[备用下载（仓库根目录 APK）](https://raw.githubusercontent.com/kagura-yami/pillow-stars-downloads/main/01-PillowStars-0.1.90-OS6-arm64.apk)　｜　[宣传片与安装指南](https://kagura-yami.github.io/pillow-stars-downloads/)
+[备用下载（仓库根目录 APK）](https://kagura-yami.github.io/pillow-stars-downloads/01-PillowStars-0.1.90-OS6-arm64.apk)　｜　[宣传片与安装指南](https://kagura-yami.github.io/pillow-stars-downloads/)
 
 ## 枕边星窗 · Pillow Stars
 
